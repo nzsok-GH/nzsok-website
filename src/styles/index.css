@@ -295,6 +295,10 @@ body {
     transform 0.2s;
   z-index: 200;
 }
+.dropdown-right {
+  left: auto;
+  right: 0;
+}
 .nav-links > li:hover .dropdown {
   opacity: 1;
   pointer-events: all;
@@ -500,8 +504,8 @@ footer a:hover {
 }
 .footer-sitemap {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 48px;
+  grid-template-columns: repeat(5, auto);
+  gap: 40px;
 }
 @media (min-width: 768px) and (max-width: 1023px) {
   .footer-sitemap {

@@ -167,7 +167,7 @@ this table in sync.
   `padding: 10px 20px`, `14px`/`700` — so call sites just add `.btn-primary` (plus layout
   classes like `inline-flex` or `hidden md:block`); don't re-specify radius/padding/font
   inline. The home hero uses the larger `.hero-cta` variant (bigger padding + 15px), but the
-  **same pill corner**. Used for the 입학안내 CTA and form links.
+  **same pill corner**. Used for form links and the 404/500 home link.
 - **Eyebrow / section labels** (`.section-label-line`, `.section-label-pill`): uppercase,
   tracked-out, purple — a short kicker above a heading.
 - **Navigation** (`.nav-main`): fixed, 72px tall, translucent ivory with `backdrop-filter:
