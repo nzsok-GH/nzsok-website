@@ -763,3 +763,15 @@ footer a:hover {
     align-self: auto;
   }
 }
+
+/* ── Volunteer page ────────────────────────────────────────── */
+.volunteer-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 48px 120px;
+}
+@media (max-width: 767px) {
+  .volunteer-main {
+    padding: 60px 20px 80px;
+  }
+}
