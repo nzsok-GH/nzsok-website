@@ -717,26 +717,6 @@ footer a:hover {
   gap: 20px;
   margin-bottom: 20px;
 }
-.enrol-contact-card {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-}
-.enrol-contact-person {
-  padding: 28px 32px;
-  flex-shrink: 0;
-}
-.enrol-contact-divider {
-  width: 1px;
-  align-self: stretch;
-  background: rgba(0,0,0,0.07);
-}
-.enrol-contact-links {
-  padding: 28px 32px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
 @media (max-width: 767px) {
   .enrol-main {
     padding: 60px 20px 80px;
@@ -757,14 +737,47 @@ footer a:hover {
   .bank-example-sep {
     display: none;
   }
-  .enrol-contact-card {
+}
+
+/* ── Contact signature ─────────────────────────────────────── */
+.contact-signature {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.contact-signature-divider {
+  width: 1px;
+  align-self: stretch;
+  background: var(--purple-200);
+}
+.contact-signature-links {
+  display: flex;
+  flex-direction: column;
+}
+.contact-signature-links a {
+  padding-block: 3px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: var(--text);
+  text-decoration: none;
+}
+.contact-signature-links a:hover {
+  color: var(--primary-dark);
+}
+@media (max-width: 767px) {
+  .contact-signature {
     flex-direction: column;
     align-items: stretch;
+    gap: 0;
   }
-  .enrol-contact-divider {
+  .contact-signature-divider {
     width: auto;
     height: 1px;
-    align-self: auto;
+    margin: 14px 0 6px;
+  }
+  .contact-signature-links a {
+    padding-block: 10px;
   }
 }
 

@@ -1,4 +1,5 @@
-import { Phone, Mail, ExternalLink } from "lucide-react";
+import { ExternalLink } from "lucide-react";
+import ContactSignature from "./ContactSignature";
 import { H2_STYLE, H3_STYLE, EYEBROW_STYLE, SECTION_GAP, SCROLL_MARGIN_TOP } from "../lib/styles";
 
 const GRADES = [
@@ -28,15 +29,6 @@ const BANK = [
     label: "레퍼런스",
     value: "학생 이름(영문) / 출생연월",
     example: "예) HongGildong1105",
-  },
-];
-
-const CONTACTS = [
-  { icon: <Phone size={16} />, value: "021 391 106", href: "tel:021391106" },
-  {
-    icon: <Mail size={16} />,
-    value: "wrjang@nzsok.school.nz",
-    href: "mailto:wrjang@nzsok.school.nz",
   },
 ];
 
@@ -365,40 +357,12 @@ export default function EnrolContent() {
       <section id="contact" style={{ marginBottom: SECTION_GAP, scrollMarginTop: SCROLL_MARGIN_TOP }}>
         <h2 style={H2_STYLE}>입학 문의</h2>
 
-        <div
-          className="rounded-2xl enrol-contact-card"
-          style={{
-            background: "#faf7f2",
-            border: "1px solid rgba(0,0,0,0.07)",
-          }}
-        >
-          {/* 담당자 */}
-          <div className="enrol-contact-person">
-            <p style={{ fontSize: 14, color: "#8a9ab0", marginBottom: 4 }}>
-              교감
-            </p>
-            <p style={{ fontSize: 20, fontWeight: 700, color: "#1c2b3a" }}>
-              장우리
-            </p>
-          </div>
-
-          <div className="enrol-contact-divider" />
-
-          {/* 연락처 */}
-          <div className="enrol-contact-links">
-            {CONTACTS.map(({ icon, value, href }) => (
-              <a
-                key={value}
-                href={href}
-                className="no-underline flex items-center gap-3"
-                style={{ color: "#1c2b3a" }}
-              >
-                <span style={{ color: "#8a9ab0", flexShrink: 0 }}>{icon}</span>
-                <span style={{ fontSize: 16, fontWeight: 600 }}>{value}</span>
-              </a>
-            ))}
-          </div>
-        </div>
+        <ContactSignature
+          name="장우리"
+          role="교감"
+          phone="021 391 106"
+          email="wrjang@nzsok.school.nz"
+        />
       </section>
     </>
   );

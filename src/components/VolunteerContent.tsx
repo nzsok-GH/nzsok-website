@@ -1,4 +1,5 @@
-import { ExternalLink, Mail } from "lucide-react";
+import { ExternalLink } from "lucide-react";
+import ContactSignature from "./ContactSignature";
 import { H2_STYLE, H3_STYLE } from "../lib/styles";
 
 const TEXT_STYLE = { fontSize: 16, color: "#4a5f75", lineHeight: 1.8 };
@@ -95,36 +96,7 @@ const VolunteerContent = () => (
     </a>
 
     <h2 style={{ ...H3_STYLE, marginTop: 48, marginBottom: 12 }}>지원 문의</h2>
-    <div
-      className="rounded-2xl enrol-contact-card"
-      style={{
-        background: "#faf7f2",
-        border: "1px solid rgba(0,0,0,0.07)",
-        maxWidth: 720,
-      }}
-    >
-      <div className="enrol-contact-person">
-        <p style={{ fontSize: 14, color: "#8a9ab0", marginBottom: 4 }}>교장</p>
-        <p style={{ fontSize: 20, fontWeight: 700, color: "#1c2b3a" }}>
-          김현정
-        </p>
-      </div>
-
-      <div className="enrol-contact-divider" />
-
-      <div className="enrol-contact-links">
-        <a
-          href="mailto:hjkim@nzsok.school.nz"
-          className="no-underline flex items-center gap-3"
-          style={{ color: "#1c2b3a" }}
-        >
-          <Mail size={16} style={{ color: "#8a9ab0", flexShrink: 0 }} />
-          <span style={{ fontSize: 16, fontWeight: 600 }}>
-            hjkim@nzsok.school.nz
-          </span>
-        </a>
-      </div>
-    </div>
+    <ContactSignature name="김현정" role="교장" email="hjkim@nzsok.school.nz" />
   </section>
 );
 
