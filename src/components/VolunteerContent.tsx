@@ -24,7 +24,7 @@ const VolunteerContent = () => (
       <p style={{ ...TEXT_STYLE, marginBottom: 36 }}>
         도우미 교사는 담임 교사와 함께 아이들을 가르치고 돌보는 보조 교사입니다.
         수업 시간에는 담임 선생님을 도와 수업을 보조하고, 놀이터 등 교실
-        밖에서는 아이들이 다치지 않도록 안전을 책임집니다.
+        밖에서는 아이들이 다치지 않도록 안전을 관리합니다.
       </p>
 
       <div style={{ marginBottom: 28 }}>
@@ -80,8 +80,7 @@ const VolunteerContent = () => (
       <div style={{ marginBottom: 28 }}>
         <h2 style={{ ...H3_STYLE, marginBottom: 8 }}>지원 방법</h2>
         <p style={TEXT_STYLE}>
-          온라인 지원서에서 참여할 수 있는 텀과 희망 반을 골라주시면 선발된 분께
-          연락드립니다.
+          온라인 지원서에서 희망 반을 골라주시면 선발된 분께 연락드립니다.
         </p>
       </div>
     </div>
