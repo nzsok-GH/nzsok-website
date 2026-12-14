@@ -40,6 +40,7 @@ nzsok-website/
 │   │   ├── about.astro     ← /about
 │   │   ├── education.astro ← /education
 │   │   ├── enrol.astro     ← /enrol
+│   │   ├── volunteer.astro ← /volunteer
 │   │   ├── media.astro     ← /media (Instagram embed only)
 │   │   ├── 404.astro       ← not-found page (bare layout)
 │   │   └── 500.astro       ← server/render error page (bare layout)
@@ -55,6 +56,7 @@ nzsok-website/
 │   │   ├── AboutSections.tsx    ← static (no JS) — intro/교가, board/staff/campus
 │   │   ├── EducationSections.tsx← static (no JS) — schedule/programs/annual
 │   │   ├── EnrolContent.tsx     ← static (no JS) — grade/procedure/tuition/contact
+│   │   ├── VolunteerContent.tsx ← static (no JS) — 도우미 recruitment/contact
 │   │   └── Footer.astro         ← static footer
 │   ├── lib/
 │   │   └── heroPhotos.ts   ← build-time loader: globs + re-encodes hero photos to WebP

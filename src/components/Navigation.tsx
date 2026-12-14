@@ -156,17 +156,53 @@ function NavigationInner({ transparent = false }: NavigationProps) {
           <Logo />
         </div>
 
-        {/* Right: admission button (desktop only) */}
+        {/* Right: nav links (desktop) */}
         <div
           className="flex items-center justify-end"
           style={{ gridColumn: 3 }}
         >
-          <a
-            href="/enrol"
-            className="btn-primary hidden md:block no-underline"
-          >
-            입학안내
-          </a>
+          <ul className="nav-links hidden md:flex items-center gap-8 list-none">
+            <li>
+              <a
+                href="/volunteer"
+                className="block px-4 py-2 text-base font-medium rounded-md"
+                style={{
+                  color: linkColor,
+                  textDecoration: "none",
+                  letterSpacing: "0.02em",
+                }}
+              >
+                도우미 교사
+              </a>
+            </li>
+            <li>
+              <a
+                href="/enrol"
+                className="block px-4 py-2 text-base font-medium rounded-md"
+                style={{
+                  color: linkColor,
+                  textDecoration: "none",
+                  letterSpacing: "0.02em",
+                }}
+              >
+                입학안내
+              </a>
+              <div className="dropdown dropdown-right">
+                <a href="/enrol#grade" onClick={closeMenu}>
+                  학년 안내
+                </a>
+                <a href="/enrol#procedure" onClick={closeMenu}>
+                  등록 절차
+                </a>
+                <a href="/enrol#tuition" onClick={closeMenu}>
+                  학비
+                </a>
+                <a href="/enrol#contact" onClick={closeMenu}>
+                  입학 문의
+                </a>
+              </div>
+            </li>
+          </ul>
         </div>
       </nav>
 
@@ -201,6 +237,21 @@ function NavigationInner({ transparent = false }: NavigationProps) {
               header: "알림마당",
               headerTo: "/media",
               links: [{ to: "/media#instagram", label: "인스타그램" }],
+            },
+            {
+              header: "도우미 교사",
+              headerTo: "/volunteer",
+              links: [{ to: "/volunteer", label: "지원 안내" }],
+            },
+            {
+              header: "입학안내",
+              headerTo: "/enrol",
+              links: [
+                { to: "/enrol#grade", label: "학년 안내" },
+                { to: "/enrol#procedure", label: "등록 절차" },
+                { to: "/enrol#tuition", label: "학비" },
+                { to: "/enrol#contact", label: "입학 문의" },
+              ],
             },
           ].map(({ header, headerTo, links }) => (
             <div key={header} className="mobile-menu-section">

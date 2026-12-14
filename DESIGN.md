@@ -151,7 +151,7 @@ this table in sync.
 - **Page `<main>` padding:** `60px 48px 120px` desktop, `60px 20px 80px` on mobile
   (≤767px). The `.page-scroll` region already starts below the fixed 72px nav, so the
   top padding is just breathing room, not nav clearance. See `.about-main`,
-  `.education-main`, `.media-main`, `.enrol-main`.
+  `.education-main`, `.media-main`, `.enrol-main`, `.volunteer-main`.
 - **Breakpoints:** mobile ≤767px, tablet 768–1023px, desktop ≥1024px (grids collapse
   4→2→1 columns accordingly).
 
@@ -167,7 +167,7 @@ this table in sync.
   `padding: 10px 20px`, `14px`/`700` — so call sites just add `.btn-primary` (plus layout
   classes like `inline-flex` or `hidden md:block`); don't re-specify radius/padding/font
   inline. The home hero uses the larger `.hero-cta` variant (bigger padding + 15px), but the
-  **same pill corner**. Used for the 입학안내 CTA and form links.
+  **same pill corner**. Used for form links and the 404/500 home link.
 - **Eyebrow / section labels** (`.section-label-line`, `.section-label-pill`): uppercase,
   tracked-out, purple — a short kicker above a heading.
 - **Navigation** (`.nav-main`): fixed, 72px tall, translucent ivory with `backdrop-filter:
