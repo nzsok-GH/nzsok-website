@@ -193,11 +193,6 @@ const SCHEDULE_INFO = [
     time: "오전 10:00 ~ 오후 1:40",
     detail: "한국어 · 역사 · 문화 · 독서 · 체육 · 음악",
   },
-  {
-    title: "특강 수업 (선택)",
-    time: "오후 1:50 ~ 오후 3:00",
-    detail: "미술 · 4D프레임 · 태권도 · 바이올린",
-  },
 ];
 
 const TIMETABLE = [
@@ -221,7 +216,6 @@ const TIMETABLE = [
     type: "regular",
   },
   { badge: "4교시", time: "1:00 ~ 1:40", label: "정규 수업", type: "regular" },
-  { badge: "특강", time: "1:50 ~ 3:00", label: "특강 수업", type: "extra" },
 ];
 
 const READING_IMAGES = [
@@ -264,9 +258,7 @@ export default function EducationSections() {
                   borderTop: i > 0 ? "1px solid rgba(0,0,0,0.06)" : "none",
                 }}
               >
-                <p style={{ ...EYEBROW_STYLE, marginBottom: 6 }}>
-                  {title}
-                </p>
+                <p style={{ ...EYEBROW_STYLE, marginBottom: 6 }}>{title}</p>
                 <p style={{ color: "#4a5f75", fontSize: 16, lineHeight: 1.7 }}>
                   <strong style={{ color: "#1c2b3a" }}>{time}</strong>
                   <br />

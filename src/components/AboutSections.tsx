@@ -3,15 +3,30 @@ import { H2_STYLE, EYEBROW_STYLE, SECTION_GAP } from "../lib/styles";
 const SONG = [
   {
     verse: "1절",
-    lines: ["우리 모여 배우자", "씩씩하게 즐겁게", "우리글과 우리말", "우리 자랑 익히자"],
+    lines: [
+      "우리 모여 배우자",
+      "씩씩하게 즐겁게",
+      "우리글과 우리말",
+      "우리 자랑 익히자",
+    ],
   },
   {
     verse: "2절",
-    lines: ["부모님과 선생님", "사랑으로 땀으로", "우리들을 가르쳐", "대한민국 빛내네"],
+    lines: [
+      "부모님과 선생님",
+      "사랑으로 땀으로",
+      "우리들을 가르쳐",
+      "대한민국 빛내네",
+    ],
   },
   {
     verse: "3절",
-    lines: ["넓은 세계 우리것", "맘껏 배워 힘키워", "우리나라 힘키워", "모든나라 벗 삼자"],
+    lines: [
+      "넓은 세계 우리것",
+      "맘껏 배워 힘키워",
+      "우리나라 힘키워",
+      "모든나라 벗 삼자",
+    ],
   },
 ];
 
@@ -60,18 +75,6 @@ const STAFF = [
       { name: "이계우", label: "2·3학년" },
     ],
   },
-  {
-    dept: "특강",
-    staff: [
-      { name: "조하은", label: "미술 1" },
-      { name: "엘리 프란시스코", label: "미술 2" },
-      { name: "이계우", label: "미술 3" },
-      { name: "심성미", label: "미술 4" },
-      { name: "권영희", label: "4D 프레임" },
-      { name: "루크 바트람", label: "바이올린 1·2" },
-      { name: "이건", label: "태권도" },
-    ],
-  },
 ];
 
 export function AboutIntroSong() {
@@ -112,7 +115,9 @@ export function AboutIntroSong() {
               marginBottom: 18,
             }}
           />
-          <p style={{ fontSize: 17, color: "#6b4faa", letterSpacing: "0.04em" }}>
+          <p
+            style={{ fontSize: 17, color: "#6b4faa", letterSpacing: "0.04em" }}
+          >
             Think positively and be bicultural
           </p>
         </div>
@@ -133,7 +138,10 @@ export function AboutIntroSong() {
         >
           <div className="about-song-grid">
             {SONG.map(({ verse, lines }, colIdx) => (
-              <div key={verse} className={colIdx > 0 ? "about-song-col-divider" : ""}>
+              <div
+                key={verse}
+                className={colIdx > 0 ? "about-song-col-divider" : ""}
+              >
                 <p
                   style={{
                     fontSize: 12,
@@ -160,7 +168,13 @@ export function AboutIntroSong() {
             ))}
           </div>
           <div style={{ marginTop: 28, textAlign: "right" }}>
-            <span style={{ fontSize: 12, color: "#8a9ab0", letterSpacing: "0.05em" }}>
+            <span
+              style={{
+                fontSize: 12,
+                color: "#8a9ab0",
+                letterSpacing: "0.05em",
+              }}
+            >
               작곡 박은별 &nbsp;·&nbsp; 작사 유승재
             </span>
           </div>
@@ -190,7 +204,9 @@ export function AboutBoardStaffCampus() {
               >
                 {name}
               </div>
-              <div style={{ fontSize: 14, color: "#4a5f75", fontWeight: 400 }}>{role}</div>
+              <div style={{ fontSize: 14, color: "#4a5f75", fontWeight: 400 }}>
+                {role}
+              </div>
             </div>
           ))}
         </div>
@@ -225,7 +241,9 @@ export function AboutBoardStaffCampus() {
                   >
                     {name}
                   </div>
-                  <div style={{ fontSize: 14, color: "#4a5f75", fontWeight: 400 }}>
+                  <div
+                    style={{ fontSize: 14, color: "#4a5f75", fontWeight: 400 }}
+                  >
                     {label}
                   </div>
                 </div>
