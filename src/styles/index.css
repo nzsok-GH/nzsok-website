@@ -711,11 +711,59 @@ footer a:hover {
   gap: 20px;
   margin-bottom: 20px;
 }
-.enrol-tuition-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
+.enrol-tuition-card {
+  padding: 32px 36px;
   margin-bottom: 20px;
+}
+.enrol-tuition-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.enrol-tuition-table th,
+.enrol-tuition-table td {
+  padding: 16px 0 16px 16px;
+  text-align: right;
+  vertical-align: middle;
+}
+.enrol-tuition-table :is(th, td):first-child {
+  padding-left: 0;
+  text-align: left;
+  white-space: nowrap;
+}
+.enrol-tuition-table thead th {
+  padding-top: 0;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(146, 120, 214, 0.3);
+}
+.enrol-tuition-table tbody tr + tr > * {
+  border-top: 1px solid rgba(0, 0, 0, 0.07);
+}
+.enrol-tuition-table tbody tr:last-child > * {
+  padding-bottom: 0;
+}
+.enrol-tuition-plan {
+  display: block;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+.enrol-tuition-due {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+.enrol-tuition-fee {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.enrol-tuition-amount {
+  font-size: 22px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
 }
 @media (max-width: 767px) {
   .enrol-main {
@@ -728,8 +776,26 @@ footer a:hover {
   .enrol-procedure-grid {
     grid-template-columns: 1fr;
   }
-  .enrol-tuition-grid {
-    grid-template-columns: 1fr;
+  .enrol-tuition-card {
+    padding: 24px 16px;
+  }
+  .enrol-tuition-table th,
+  .enrol-tuition-table td {
+    padding-left: 8px;
+  }
+  .enrol-tuition-plan {
+    font-size: 15px;
+  }
+  .enrol-tuition-due {
+    font-size: 12px;
+  }
+  .enrol-tuition-fee {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+  }
+  .enrol-tuition-amount {
+    font-size: 18px;
   }
   .bank-example {
     display: block;

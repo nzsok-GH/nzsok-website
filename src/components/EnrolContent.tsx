@@ -16,10 +16,29 @@ const GRADES = [
   { school: "중등부 3학년", local: "Year 10" },
 ];
 
-const DISCOUNTS = [
-  { label: "첫째", amount: "$450" },
-  { label: "둘째", amount: "$430", note: "$20 할인" },
-  { label: "셋째", amount: "$225", note: "50% 할인" },
+const TUITION_PLANS = [
+  { name: "얼리버드", due: "2026년 12월 31일까지 입금", early: true },
+  { name: "2027학년도 학비", due: "2027년 1월 1일부터 입금", early: false },
+];
+
+type Fee = { amount: string; note?: string };
+
+const TUITION: { label: string; fees: Fee[] }[] = [
+  { label: "첫째 자녀", fees: [{ amount: "$450" }, { amount: "$480" }] },
+  {
+    label: "둘째 자녀",
+    fees: [
+      { amount: "$430", note: "$20 할인" },
+      { amount: "$450", note: "$30 할인" },
+    ],
+  },
+  {
+    label: "셋째 자녀",
+    fees: [
+      { amount: "$225", note: "50% 할인" },
+      { amount: "$240", note: "50% 할인" },
+    ],
+  },
 ];
 
 const BANK = [
@@ -220,99 +239,95 @@ export default function EnrolContent() {
       <section id="tuition" style={{ marginBottom: SECTION_GAP, scrollMarginTop: SCROLL_MARGIN_TOP }}>
         <h2 style={H2_STYLE}>학비</h2>
 
-        {/* 정규 수업 학비 + 다자녀 할인 */}
-        <div className="enrol-tuition-grid">
-          <div style={{ padding: "4px 0" }}>
-            <p style={{ fontSize: 14, color: "#8a9ab0", marginBottom: 6 }}>
-              정규 수업
-            </p>
-            <div className="flex items-baseline gap-3">
-              <span
-                style={{
-                  fontFamily: "'SUIT', sans-serif",
-                  fontSize: "clamp(36px,5vw,52px)",
-                  fontWeight: 800,
-                  color: "#9278d6",
-                  lineHeight: 1,
-                  fontVariantNumeric: "tabular-nums",
-                }}
-              >
-                $450
-              </span>
-              <span style={{ fontSize: 15, color: "#4a5f75" }}>/ 년</span>
-            </div>
-            <p
-              style={{
-                fontSize: 15,
-                color: "#4a5f75",
-                marginTop: 8,
-                lineHeight: 1.6,
-              }}
-            >
-              학비는 1년 전체 학비(연 학비)입니다.
-              <br />
-              학비 납부가 완료되어야 등록이 확정됩니다.
-            </p>
-          </div>
+        <p
+          style={{
+            fontSize: 16,
+            color: "#4a5f75",
+            lineHeight: 1.7,
+            marginBottom: 24,
+          }}
+        >
+          입금 시기에 따라 2026학년도 얼리버드 학비 또는 2027학년도 학비가
+          적용됩니다.{" "}
+          <span style={{ fontSize: 14, color: "#8a9ab0" }}>
+            (연간 / 1년 기준)
+          </span>
+        </p>
 
-          <div
-            className="rounded-2xl"
-            style={{
-              background: "#e8e0f7",
-              border: "1px solid rgba(146,120,214,0.15)",
-              padding: "32px 36px",
-            }}
-          >
-            <p
-              style={{
-                fontSize: 14,
-                fontWeight: 700,
-                color: "#7a62c0",
-                letterSpacing: "0.06em",
-                marginBottom: 16,
-              }}
-            >
-              다자녀 학비 할인
-            </p>
-            {DISCOUNTS.map(({ label, amount, note }) => (
-              <div
-                key={label}
-                className="flex items-center justify-between"
-                style={{
-                  paddingBlock: 8,
-                  borderBottom:
-                    label !== "셋째" ? "1px solid rgba(0,0,0,0.07)" : "none",
-                }}
-              >
-                <span style={{ fontSize: 15, color: "#4a5f75" }}>{label}</span>
-                <div className="flex items-center gap-2">
-                  {note && (
+        {/* 얼리버드 vs 2027학년도 + 다자녀 할인 */}
+        <div
+          className="enrol-tuition-card rounded-2xl"
+          style={{
+            background: "#e8e0f7",
+            border: "1px solid rgba(146,120,214,0.15)",
+          }}
+        >
+          <table className="enrol-tuition-table">
+            <thead>
+              <tr>
+                <th scope="col">
+                  <span className="sr-only">구분</span>
+                </th>
+                {TUITION_PLANS.map(({ name, due, early }) => (
+                  <th key={name} scope="col">
                     <span
-                      style={{
-                        fontSize: 12,
-                        color: "#9278d6",
-                        background: "rgba(146,120,214,0.12)",
-                        padding: "2px 7px",
-                        borderRadius: 999,
-                      }}
+                      className="enrol-tuition-plan"
+                      style={{ color: early ? "#7a62c0" : "#1c2b3a" }}
                     >
-                      {note}
+                      {name}
                     </span>
-                  )}
-                  <span
-                    style={{
-                      fontSize: 17,
-                      fontWeight: 700,
-                      color: "#1c2b3a",
-                      fontVariantNumeric: "tabular-nums",
-                    }}
+                    <span
+                      className="enrol-tuition-due"
+                      style={{ color: early ? "#7a62c0" : "#4a5f75" }}
+                    >
+                      {due}
+                    </span>
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {TUITION.map(({ label, fees }) => (
+                <tr key={label}>
+                  <th
+                    scope="row"
+                    style={{ fontSize: 15, fontWeight: 400, color: "#4a5f75" }}
                   >
-                    {amount}
-                  </span>
-                </div>
-              </div>
-            ))}
-          </div>
+                    {label}
+                  </th>
+                  {fees.map(({ amount, note }, i) => (
+                    <td key={TUITION_PLANS[i].name}>
+                      <div className="enrol-tuition-fee">
+                        {note && (
+                          <span
+                            style={{
+                              fontSize: 12,
+                              color: "#9278d6",
+                              background: "rgba(146,120,214,0.12)",
+                              padding: "2px 7px",
+                              borderRadius: 999,
+                            }}
+                          >
+                            {note}
+                          </span>
+                        )}
+                        <span
+                          className="enrol-tuition-amount"
+                          style={{
+                            color: TUITION_PLANS[i].early
+                              ? "#7a62c0"
+                              : "#1c2b3a",
+                          }}
+                        >
+                          {amount}
+                        </span>
+                      </div>
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
 
         {/* 학비 납부 */}
@@ -343,7 +358,6 @@ export default function EnrolContent() {
                 {value}
                 {example && (
                   <span className="bank-example" style={{ color: "#8a9ab0" }}>
-                    <span className="bank-example-sep"> · </span>
                     {example}
                   </span>
                 )}
