@@ -55,6 +55,16 @@ to violate:
 
 **Media page** (`media.astro`): Instagram only — the `<behold-widget>` web component (script loaded in the layout head). There is no photo-album gallery or CMS.
 
+### Copy — follow [`COPY.md`](COPY.md)
+
+Before writing or editing any Korean copy (page text, headings, buttons, alt text, meta
+`description`), read and follow [`COPY.md`](COPY.md). It mirrors the 문구 section of
+nzsok-hub's `src/stories/Rules.mdx`; change both together. Open copy fixes are tracked in
+[`docs/TODO.md`](docs/TODO.md).
+
+One site-only exception: the website says **학부모**, not 보호자, even though COPY.md's 용어
+table lists 학부모 as a term to avoid. Don't "fix" it back.
+
 ## Deployment
 
 Vercel auto-detects Astro (`astro build` → `dist/`). No `vercel.json` rewrite is needed since routes are real HTML files. `public/` holds static assets (logo, favicons, `classdojo/`, `sherwood-school/`, `robots.txt`). The sitemap is generated automatically at build by `@astrojs/sitemap` (`sitemap-index.xml`) from the actual routes — no manual upkeep.
