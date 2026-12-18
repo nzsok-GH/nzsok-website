@@ -711,6 +711,9 @@ footer a:hover {
   gap: 20px;
   margin-bottom: 20px;
 }
+.bank-example {
+  margin-left: 20px;
+}
 .enrol-tuition-card {
   padding: 32px 36px;
   margin-bottom: 20px;
@@ -799,9 +802,7 @@ footer a:hover {
   }
   .bank-example {
     display: block;
-  }
-  .bank-example-sep {
-    display: none;
+    margin-left: 0;
   }
 }
 
