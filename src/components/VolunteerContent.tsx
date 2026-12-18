@@ -23,8 +23,8 @@ const VolunteerContent = () => (
     <div style={{ maxWidth: 720 }}>
       <p style={{ ...TEXT_STYLE, marginBottom: 36 }}>
         도우미 교사는 담임 교사와 함께 아이들을 가르치고 돌보는 보조 교사입니다.
-        수업 시간에는 담임 선생님을 도와 수업을 보조하고, 놀이터 등 교실
-        밖에서는 아이들이 다치지 않도록 안전을 관리합니다.
+        수업 시간에는 담임 교사의 수업을 돕고 교실 밖에서는 아이들이 다치지
+        않도록 안전을 관리합니다.
       </p>
 
       <div style={{ marginBottom: 28 }}>
@@ -63,8 +63,8 @@ const VolunteerContent = () => (
           >
             수료증과 장학금은 1년간 결석이 총 5회 미만인 경우에만 해당됩니다.
             <br />
-            현지 학교 캠프나 행사, 또는 가족 장례식으로 빠진 날은 증빙된 경우
-            결석에서 제외됩니다.
+            현지 학교 캠프나 행사, 가족 장례식으로 빠진 날은 증빙 서류 제출 시
+            결석에서 제외합니다.
           </p>
         </div>
       </div>
@@ -72,7 +72,7 @@ const VolunteerContent = () => (
       <div style={{ marginBottom: 28 }}>
         <h2 style={{ ...H3_STYLE, marginBottom: 8 }}>지원 자격</h2>
         <p style={TEXT_STYLE}>
-          현지 학교 Year 11부터 지원할 수 있으며, 만 18세 미만은 보호자 동의가
+          현지 학교 Year 11부터 지원할 수 있습니다. 만 18세 미만은 학부모 동의가
           필요합니다.
         </p>
       </div>

@@ -48,7 +48,7 @@ function LoadingScreenInner() {
         {/* Full-colour logo revealed bottom-to-top */}
         <img
           src="/logo.png"
-          alt="NZ School of Korean"
+          alt="New Zealand School of Korea (NZSOK)"
           width={310}
           height={293}
           loading="eager"

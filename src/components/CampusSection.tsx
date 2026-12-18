@@ -166,7 +166,7 @@ function CampusCarousel() {
         >
           <img
             src={img.src}
-            alt={`Sherwood School — ${img.label}`}
+            alt={`Sherwood School ${img.label}`}
             width={1600}
             height={1200}
             loading="lazy"
@@ -219,10 +219,9 @@ function CampusSectionInner() {
           maxWidth: 720,
         }}
       >
-        수업이 진행되는 Sherwood School은 브라운스 베이에 위치한 공립
-        초등학교입니다. 우리 학교는 14개의 교실, 3개의 놀이터와 강당을 사용하며,
-        수업 시간 중에는 안전한 학습 환경을 위해 외부인의 교내 출입이
-        통제됩니다.
+        수업 장소인 Sherwood School은 브라운스 베이에 있는 공립 초등학교입니다.
+        우리 학교는 교실 14개와 놀이터 3개, 강당을 사용합니다. 수업 중에는
+        안전을 위해 외부인의 교내 출입을 통제합니다.
       </p>
 
       <CampusCarousel />

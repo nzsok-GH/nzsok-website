@@ -1,6 +1,12 @@
 import { ExternalLink } from "lucide-react";
 import ContactSignature from "./ContactSignature";
-import { H2_STYLE, H3_STYLE, EYEBROW_STYLE, SECTION_GAP, SCROLL_MARGIN_TOP } from "../lib/styles";
+import {
+  H2_STYLE,
+  H3_STYLE,
+  EYEBROW_STYLE,
+  SECTION_GAP,
+  SCROLL_MARGIN_TOP,
+} from "../lib/styles";
 
 const GRADES = [
   { school: "다람쥐반", local: "만 4세 (유치원)" },
@@ -55,7 +61,13 @@ export default function EnrolContent() {
   return (
     <>
       {/* 학년 안내 */}
-      <section id="grade" style={{ marginBottom: SECTION_GAP, scrollMarginTop: SCROLL_MARGIN_TOP }}>
+      <section
+        id="grade"
+        style={{
+          marginBottom: SECTION_GAP,
+          scrollMarginTop: SCROLL_MARGIN_TOP,
+        }}
+      >
         <h2 style={H2_STYLE}>학년 안내</h2>
 
         <div style={{ overflowX: "auto" }}>
@@ -130,7 +142,10 @@ export default function EnrolContent() {
       {/* 등록 절차 */}
       <section
         id="procedure"
-        style={{ marginBottom: SECTION_GAP, scrollMarginTop: SCROLL_MARGIN_TOP }}
+        style={{
+          marginBottom: SECTION_GAP,
+          scrollMarginTop: SCROLL_MARGIN_TOP,
+        }}
       >
         <h2 style={H2_STYLE}>등록 절차</h2>
 
@@ -153,9 +168,7 @@ export default function EnrolContent() {
             >
               1
             </div>
-            <h3 style={{ ...H3_STYLE, marginBottom: 8 }}>
-              입학 원서 제출
-            </h3>
+            <h3 style={{ ...H3_STYLE, marginBottom: 8 }}>입학 원서 제출</h3>
             <p
               style={{
                 fontSize: 15,
@@ -173,7 +186,7 @@ export default function EnrolContent() {
               rel="noopener noreferrer"
               className="btn-primary inline-flex items-center gap-2 no-underline"
             >
-              양식 작성 <ExternalLink size={14} />
+              입학 원서 작성 <ExternalLink size={14} />
             </a>
           </div>
 
@@ -194,11 +207,9 @@ export default function EnrolContent() {
             >
               2
             </div>
-            <h3 style={{ ...H3_STYLE, marginBottom: 8 }}>
-              학비 납부
-            </h3>
+            <h3 style={{ ...H3_STYLE, marginBottom: 8 }}>학비 납부</h3>
             <p style={{ fontSize: 15, color: "#4a5f75", lineHeight: 1.7 }}>
-              학비 입금이 확인되면 2027학년도 등록이 최종 완료됩니다.
+              학비 입금이 확인되면 2027학년도 등록이 완료됩니다.
             </p>
           </div>
         </div>
@@ -229,14 +240,20 @@ export default function EnrolContent() {
               margin: 0,
             }}
           >
-            입학 원서만 제출하신 경우에는 등록이 완료되지 않습니다. 학비
-            납부까지 완료하셔야 등록이 확정됩니다.
+            입학 원서만 제출해서는 등록이 완료되지 않습니다. 학비를 내셔야
+            등록이 확정됩니다.
           </p>
         </div>
       </section>
 
       {/* 학비 */}
-      <section id="tuition" style={{ marginBottom: SECTION_GAP, scrollMarginTop: SCROLL_MARGIN_TOP }}>
+      <section
+        id="tuition"
+        style={{
+          marginBottom: SECTION_GAP,
+          scrollMarginTop: SCROLL_MARGIN_TOP,
+        }}
+      >
         <h2 style={H2_STYLE}>학비</h2>
 
         <p
@@ -247,11 +264,8 @@ export default function EnrolContent() {
             marginBottom: 24,
           }}
         >
-          입금 시기에 따라 2026학년도 얼리버드 학비 또는 2027학년도 학비가
-          적용됩니다.{" "}
-          <span style={{ fontSize: 14, color: "#8a9ab0" }}>
-            (연간 / 1년 기준)
-          </span>
+          입금 시기에 따라 얼리버드 학비 또는 2027학년도 학비가 적용됩니다.{" "}
+          <span style={{ fontSize: 14, color: "#8a9ab0" }}>(1년 기준)</span>
         </p>
 
         {/* 얼리버드 vs 2027학년도 + 다자녀 할인 */}
@@ -332,9 +346,7 @@ export default function EnrolContent() {
 
         {/* 학비 납부 */}
         <div style={{ padding: "4px 0", marginTop: 36 }}>
-          <p style={{ ...EYEBROW_STYLE, marginBottom: 16 }}>
-            학비 납부
-          </p>
+          <p style={{ ...EYEBROW_STYLE, marginBottom: 16 }}>학비 납부</p>
           {BANK.map(({ label, value, example }) => (
             <div
               key={label}
@@ -368,7 +380,13 @@ export default function EnrolContent() {
       </section>
 
       {/* 문의하기 */}
-      <section id="contact" style={{ marginBottom: SECTION_GAP, scrollMarginTop: SCROLL_MARGIN_TOP }}>
+      <section
+        id="contact"
+        style={{
+          marginBottom: SECTION_GAP,
+          scrollMarginTop: SCROLL_MARGIN_TOP,
+        }}
+      >
         <h2 style={H2_STYLE}>입학 문의</h2>
 
         <ContactSignature

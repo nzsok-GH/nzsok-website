@@ -17,7 +17,7 @@ const LEVELS = [
   },
   {
     label: "초등 저학년",
-    sub: "1–3학년",
+    sub: "1~3학년",
     bg: "rgba(230,210,245,0.3)",
     border: "rgba(146,120,214,0.3)",
     headerBg: "rgba(230,210,245,0.6)",
@@ -33,7 +33,7 @@ const LEVELS = [
   },
   {
     label: "초등 고학년",
-    sub: "4–6학년",
+    sub: "4~6학년",
     bg: "rgba(193,235,215,0.3)",
     border: "rgba(60,160,110,0.3)",
     headerBg: "rgba(193,235,215,0.6)",
@@ -190,7 +190,7 @@ function renderEventLine(line: string, type: string, j: number) {
 const SCHEDULE_INFO = [
   {
     title: "정규 수업",
-    time: "오전 10:00 ~ 오후 1:40",
+    time: "오전 10:00~오후 1:40",
     detail: "한국어 · 역사 · 문화 · 독서 · 체육 · 음악",
   },
 ];
@@ -198,24 +198,24 @@ const SCHEDULE_INFO = [
 const TIMETABLE = [
   {
     badge: "1교시",
-    time: "10:00 ~ 10:40",
+    time: "10:00~10:40",
     label: "정규 수업",
     type: "regular",
   },
   {
     badge: "2교시",
-    time: "10:50 ~ 11:30",
+    time: "10:50~11:30",
     label: "정규 수업",
     type: "regular",
   },
-  { badge: "점심", time: "11:30 ~ 12:10", label: "점심 시간", type: "lunch" },
+  { badge: "점심", time: "11:30~12:10", label: "점심 시간", type: "lunch" },
   {
     badge: "3교시",
-    time: "12:10 ~ 12:50",
+    time: "12:10~12:50",
     label: "정규 수업",
     type: "regular",
   },
-  { badge: "4교시", time: "1:00 ~ 1:40", label: "정규 수업", type: "regular" },
+  { badge: "4교시", time: "1:00~1:40", label: "정규 수업", type: "regular" },
 ];
 
 const READING_IMAGES = [
