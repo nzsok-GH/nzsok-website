@@ -7,7 +7,7 @@
 Official website for the **New Zealand School of Korea**
 (뉴질랜드 한민족 한글학교)
 
-Astro 5 · React 19 islands · TypeScript · Tailwind CSS v4 · Vercel
+Astro 7 · React 19 islands · TypeScript · Tailwind CSS v4 · Vercel
 
 [Production](https://www.nzsok.school.nz/) · [Preview](https://nzsok-website.vercel.app)
 
@@ -19,7 +19,7 @@ Astro 5 · React 19 islands · TypeScript · Tailwind CSS v4 · Vercel
 
 | Layer | Choice |
 |---|---|
-| Framework | Astro 5 (static output) with `@astrojs/react` for islands |
+| Framework | Astro 7 (static output) with `@astrojs/react` for islands |
 | Routing | File-based (`src/pages/*.astro`) + View Transitions (`<ClientRouter />`) |
 | Language | TypeScript |
 | Styling | Tailwind CSS v4 via `@tailwindcss/vite` (`@theme {}` for brand tokens) |
