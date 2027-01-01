@@ -29,7 +29,10 @@ const VolunteerContent = () => (
 
       <div style={{ marginBottom: 28 }}>
         <h2 style={{ ...H3_STYLE, marginBottom: 8 }}>혜택</h2>
-        <ul className="list-disc" style={{ ...TEXT_STYLE, paddingLeft: 20 }}>
+        <ul
+          className="list-disc flex flex-col gap-2"
+          style={{ ...TEXT_STYLE, lineHeight: 1.5, paddingLeft: 20 }}
+        >
           {BENEFITS.map(({ label, note }) => (
             <li key={label}>{note ? `${label}: ${note}` : label}</li>
           ))}
@@ -53,19 +56,18 @@ const VolunteerContent = () => (
           >
             ※
           </span>
-          <p
-            style={{
-              fontSize: 15,
-              color: "#6b5000",
-              lineHeight: 1.6,
-              margin: 0,
-            }}
+          <div
+            className="flex flex-col gap-2"
+            style={{ fontSize: 15, color: "#6b5000", lineHeight: 1.6 }}
           >
-            수료증과 장학금은 1년간 결석이 총 5회 미만인 경우에만 해당됩니다.
-            <br />
-            현지 학교 캠프나 행사, 가족 장례식으로 빠진 날은 증빙 서류 제출 시
-            결석에서 제외합니다.
-          </p>
+            <p>
+              수료증과 장학금은 1년간 결석이 총 5회 미만인 경우에만 해당됩니다.
+            </p>
+            <p>
+              현지 학교 캠프나 행사, 가족 장례식으로 빠진 날은 증빙 서류 제출 시
+              결석에서 제외합니다.
+            </p>
+          </div>
         </div>
       </div>
 

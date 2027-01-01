@@ -223,7 +223,7 @@ export function AboutBoardStaffCampus() {
                 ...EYEBROW_STYLE,
                 borderBottom: "1px solid rgba(0,0,0,0.07)",
                 paddingBottom: 10,
-                marginBottom: 20,
+                marginBottom: 8,
               }}
             >
               {dept}
