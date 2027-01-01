@@ -12,8 +12,8 @@
 - [ ] 용어: `src/components/EnrolContent.tsx:161` "확인 이메일을 보내드립니다"를 "확인 메일을 보내 드립니다"로 고칩니다.
 - [ ] 띄어쓰기
   - `src/components/VolunteerContent.tsx:83` "골라주시면" → "골라 주시면"
-  - `src/components/EducationSections.tsx:461` "전학년" → "전 학년"
-  - `src/components/EducationSections.tsx:211` "점심 시간" → "점심시간"
+  - `src/components/EducationSections.tsx:507` "전학년" → "전 학년"
+  - `src/components/EducationSections.tsx:257` "점심 시간" → "점심시간"
 - [ ] 버튼: `src/pages/404.astro:25`, `src/pages/500.astro:24`의 "홈으로 돌아가기"를 "홈으로"로 고칩니다.
 
 ## 끝낸 것

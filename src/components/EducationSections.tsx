@@ -69,87 +69,131 @@ const LEVELS = [
   },
 ];
 
-const MAX_WEEKS = 9;
+// week: null marks events outside class weeks; they skip the current-week highlight
 const TERMS = [
   {
     label: "텀 1",
-    weeks: "7주",
+    weeks: "8주",
     rows: [
-      { week: 1, date: "2월 14일", event: "입학 및 개학식", type: "special" },
-      { week: 2, date: "2월 21일", event: "", type: "" },
-      { week: 3, date: "2월 28일", event: "", type: "" },
+      { week: 1, date: "2월 13일", event: "입학 및 개학식", type: "special" },
       {
-        week: 4,
-        date: "3월 7일",
-        event: "독서 프로그램 시작",
+        week: 2,
+        date: "2월 20일",
+        event: "전교생 책 읽기 프로그램 시작",
         type: "special",
       },
-      { week: 5, date: "3월 14일", event: "화재대피 훈련", type: "" },
-      { week: 6, date: "3월 21일", event: "", type: "" },
-      { week: 7, date: "3월 28일", event: "", type: "" },
+      { week: 3, date: "2월 27일", event: "", type: "" },
+      { week: 4, date: "3월 6일", event: "", type: "" },
+      { week: 5, date: "3월 13일", event: "화재대피 훈련", type: "" },
+      {
+        week: 6,
+        date: "3월 20일",
+        event: "초등 저학년 그림일기 대회",
+        type: "special",
+      },
+      { week: 7, date: "3월 27일", event: "Easter 휴교", type: "holiday" },
+      { week: 8, date: "4월 3일", event: "1텀 모범상", type: "" },
+      {
+        week: null,
+        date: "1월 23일",
+        event: "전체 교사 워크숍",
+        type: "",
+      },
+      {
+        week: null,
+        date: "4월 10일",
+        event: "중고등부 리더십 캠프",
+        type: "special",
+      },
+      {
+        week: null,
+        date: "4월 17일",
+        event: "NZ 나의 꿈 말하기 대회\n(타우랑아)",
+        type: "special",
+      },
     ],
   },
   {
     label: "텀 2",
-    weeks: "8주",
+    weeks: "9주",
     rows: [
-      { week: 1, date: "5월 2일", event: "", type: "" },
-      { week: 2, date: "5월 9일", event: "", type: "" },
-      { week: 3, date: "5월 16일", event: "학부모 상담", type: "" },
-      { week: 4, date: "5월 23일", event: "학부모 상담", type: "" },
+      { week: 1, date: "5월 1일", event: "그림일기 대회", type: "special" },
+      { week: 2, date: "5월 8일", event: "", type: "" },
+      { week: 3, date: "5월 15일", event: "지진대피 및 락다운 훈련", type: "" },
+      { week: 4, date: "5월 22일", event: "학부모 상담", type: "" },
+      { week: 5, date: "5월 29일", event: "학부모 상담", type: "" },
       {
-        week: 5,
-        date: "5월 30일",
-        event: "King's Birthday 휴교",
-        type: "holiday",
+        week: 6,
+        date: "6월 5일",
+        event: "King's Birthday 정상 수업",
+        type: "",
       },
-      { week: 6, date: "6월 6일", event: "", type: "" },
-      { week: 7, date: "6월 13일", event: "중간 평가", type: "" },
-      { week: 8, date: "6월 20일", event: "지진대피 훈련", type: "special" },
-      { week: 9, date: "6월 27일", event: "", type: "" },
+      { week: 7, date: "6월 12일", event: "중간 평가", type: "" },
+      { week: 8, date: "6월 19일", event: "2텀 모범상", type: "" },
+      { week: 9, date: "6월 26일", event: "Matariki 휴교", type: "holiday" },
     ],
   },
   {
     label: "텀 3",
     weeks: "9주",
     rows: [
-      { week: 1, date: "7월 25일", event: "", type: "" },
-      { week: 2, date: "8월 1일", event: "", type: "" },
-      { week: 3, date: "8월 8일", event: "", type: "" },
-      { week: 4, date: "8월 15일", event: "", type: "" },
-      { week: 5, date: "8월 22일", event: "동화 발표회", type: "special" },
-      { week: 6, date: "8월 29일", event: "", type: "" },
-      { week: 7, date: "9월 5일", event: "", type: "" },
-      { week: 8, date: "9월 12일", event: "", type: "" },
-      { week: 9, date: "9월 19일", event: "추석 수업", type: "special" },
+      { week: 1, date: "7월 24일", event: "", type: "" },
+      { week: 2, date: "7월 31일", event: "", type: "" },
+      { week: 3, date: "8월 7일", event: "", type: "" },
+      { week: 4, date: "8월 14일", event: "8.15 광복절", type: "special" },
+      { week: 5, date: "8월 21일", event: "", type: "" },
+      { week: 6, date: "8월 28일", event: "동해 · 독도 수업", type: "special" },
+      { week: 7, date: "9월 4일", event: "", type: "" },
+      { week: 8, date: "9월 11일", event: "3텀 모범상", type: "" },
+      {
+        week: 9,
+        date: "9월 18일",
+        event: "개교 30주년 전통 문화 잔치",
+        type: "special",
+      },
+      { week: null, date: "9월 15일", event: "추석", type: "special" },
+      {
+        week: null,
+        date: "10월 1~2일",
+        event: "오세아니아 교사 연수\n(오클랜드)",
+        type: "",
+      },
     ],
   },
   {
     label: "텀 4",
-    weeks: "8주",
+    weeks: "9주",
     rows: [
-      { week: 1, date: "10월 17일", event: "한글 사랑 대회", type: "special" },
-      { week: 2, date: "10월 24일", event: "", type: "" },
-      { week: 3, date: "10월 31일", event: "", type: "" },
-      { week: 4, date: "11월 7일", event: "휴교", type: "holiday" },
-      { week: 5, date: "11월 14일", event: "", type: "" },
-      { week: 6, date: "11월 21일", event: "", type: "" },
+      { week: 1, date: "10월 16일", event: "한글 사랑 대회", type: "special" },
+      { week: 2, date: "10월 23일", event: "Labour Day 휴교", type: "holiday" },
+      { week: 3, date: "10월 30일", event: "", type: "" },
+      { week: 4, date: "11월 6일", event: "중3 체험학습", type: "" },
+      { week: 5, date: "11월 13일", event: "", type: "" },
+      { week: 6, date: "11월 20일", event: "학년말 평가", type: "" },
       {
         week: 7,
-        date: "11월 28일",
+        date: "11월 27일",
         event: "교내 나의 꿈 말하기 대회",
         type: "special",
       },
-      { week: 8, date: "12월 5일", event: "", type: "" },
+      { week: 8, date: "12월 4일", event: "", type: "" },
       {
         week: 9,
-        date: "12월 12일",
+        date: "12월 11일",
         event: "종업식 및 졸업식",
+        type: "special",
+      },
+      {
+        week: null,
+        date: "2월 12일",
+        event: "2028년 입학 및 개학식",
         type: "special",
       },
     ],
   },
 ];
+
+const MAX_ROWS = Math.max(...TERMS.map(({ rows }) => rows.length));
 
 const eventColor = (type: string) =>
   type === "holiday" ? "#b94040" : type === "special" ? "#7c5ecf" : "#1c2b3a";
@@ -168,9 +212,11 @@ function renderEventLine(line: string, type: string, j: number) {
         ...(j > 0 ? { marginTop: 5 } : {}),
       }}
     >
-      <span style={{ color: eventColor(type), fontWeight: type ? 500 : 400 }}>
-        {main}
-      </span>
+      {main && (
+        <span style={{ color: eventColor(type), fontWeight: type ? 500 : 400 }}>
+          {main}
+        </span>
+      )}
       {note && (
         <span
           style={{
@@ -605,7 +651,7 @@ export default function EducationSections() {
               </tr>
             </thead>
             <tbody>
-              {Array.from({ length: MAX_WEEKS }, (_, i) => (
+              {Array.from({ length: MAX_ROWS }, (_, i) => (
                 <tr
                   key={i}
                   style={{ background: i % 2 === 0 ? "#fff" : "#fdfcfa" }}
@@ -621,6 +667,7 @@ export default function EducationSections() {
                             padding: "8px 10px",
                             borderBottom: "1px solid rgba(0,0,0,0.05)",
                             borderRight: "1px solid rgba(0,0,0,0.05)",
+                            borderLeft: "3px solid transparent",
                             textAlign: "center",
                             color: "#8a9ab0",
                           }}
@@ -650,7 +697,7 @@ export default function EducationSections() {
                     return [
                       <td
                         key={`${label}-w`}
-                        data-edu-week={row.date}
+                        data-edu-week={row.week ? row.date : undefined}
                         style={{
                           padding: "8px 10px",
                           borderBottom: "1px solid rgba(0,0,0,0.05)",
@@ -662,7 +709,7 @@ export default function EducationSections() {
                           fontVariantNumeric: "tabular-nums",
                         }}
                       >
-                        {row.week}
+                        {row.week ?? "—"}
                       </td>,
                       <td
                         key={`${label}-d`}
@@ -732,7 +779,7 @@ export default function EducationSections() {
               >
                 <colgroup>
                   <col style={{ width: 44 }} />
-                  <col style={{ width: 76 }} />
+                  <col style={{ width: 88 }} />
                   <col />
                 </colgroup>
                 <thead>
@@ -782,7 +829,7 @@ export default function EducationSections() {
                       style={{ background: i % 2 === 0 ? "#fff" : "#fdfcfa" }}
                     >
                       <td
-                        data-edu-week={row.date}
+                        data-edu-week={row.week ? row.date : undefined}
                         style={{
                           padding: "8px 10px",
                           borderBottom: "1px solid rgba(0,0,0,0.05)",
@@ -794,7 +841,7 @@ export default function EducationSections() {
                           fontVariantNumeric: "tabular-nums",
                         }}
                       >
-                        {row.week}
+                        {row.week ?? "—"}
                       </td>
                       <td
                         style={{
@@ -830,7 +877,7 @@ export default function EducationSections() {
             would otherwise freeze it to the deploy date) */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){function apply(){var now=new Date();document.querySelectorAll('[data-edu-week]').forEach(function(w){var m=(w.getAttribute('data-edu-week')||'').match(/(\\d+)월\\s*(\\d+)일/);if(!m)return;var d=new Date(2026,parseInt(m[1])-1,parseInt(m[2]));var diff=(d-now)/86400000;var cur=diff>=-6&&diff<=0;var dd=w.nextElementSibling,e=dd&&dd.nextElementSibling,t=cur?'rgba(146,120,214,0.08)':'';[w,dd,e].forEach(function(c){if(c)c.style.background=t;});w.style.borderLeft=cur?'3px solid #9278d6':'3px solid transparent';w.style.color=cur?'#7c5ecf':'#8a9ab0';});}if(document.readyState!=='loading')apply();else document.addEventListener('DOMContentLoaded',apply);document.addEventListener('astro:page-load',apply);})();`,
+            __html: `(function(){function apply(){var now=new Date();document.querySelectorAll('[data-edu-week]').forEach(function(w){var m=(w.getAttribute('data-edu-week')||'').match(/(\\d+)월\\s*(\\d+)일/);if(!m)return;var d=new Date(2027,parseInt(m[1])-1,parseInt(m[2]));var diff=(d-now)/86400000;var cur=diff>=-6&&diff<=0;var dd=w.nextElementSibling,e=dd&&dd.nextElementSibling,t=cur?'rgba(146,120,214,0.08)':'';[w,dd,e].forEach(function(c){if(c)c.style.background=t;});w.style.borderLeft=cur?'3px solid #9278d6':'3px solid transparent';w.style.color=cur?'#7c5ecf':'#8a9ab0';});}if(document.readyState!=='loading')apply();else document.addEventListener('DOMContentLoaded',apply);document.addEventListener('astro:page-load',apply);})();`,
           }}
         />
       </section>
